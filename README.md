@@ -1,2 +1,2 @@
 # o
-OpenAI only playground 2026
+OpenAI専用プレイグラウンド 2026
